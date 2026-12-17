@@ -1,0 +1,16 @@
+.env
+.env.*
+instance/
+output/
+tmp/
+.deploy/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sql
+*.db
+*.sqlite*
+*.key
+*.pem
+*.enc
