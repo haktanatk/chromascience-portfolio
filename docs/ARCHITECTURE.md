@@ -41,6 +41,8 @@ flowchart TD
 
 **Bildirimler:** Talep türü ve sorumlu ataması bildirim alıcılarını belirler. Gönderim sonucu kayıtta izlenir; ileti gönderilemese de talep kaydı korunur.
 
+**Analiz:** Sayfa ve ürün görüntülemeleri, aramalar, sepete eklemeler ve fiyat talepleri dönemsel raporlarda bir araya getirilir. Böylece katalog ilgisi ile talep oluşturma adımları birlikte değerlendirilebilir. [Analiz alanı ve katkıları](ANALYTICS.md).
+
 ## Arayüz yaklaşımı
 
 Ziyaretçi ekranları ürün keşfi ve talep oluşturmayı, ekip ekranları ise takip ve iş paylaşımını öne çıkarır. Ortak tasarım dili, mobil uyumluluk ve içerik önizlemesi bu iki kullanımın tutarlı kalmasını sağlar.

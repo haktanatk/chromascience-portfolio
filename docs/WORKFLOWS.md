@@ -18,6 +18,10 @@ Ziyaretçi ürünleri ve adetleri tek talepte toplayabilir. Ekip; talep türün�
 
 ## Asistandan canlı temsilciye
 
+![Kurgusal bilgilerle canlı destek görünümü](screenshots/live-support-demo.png)
+
+*Bu görseldeki kişi ve e-posta bilgileri temsili olarak değiştirilmiştir. Telefonlar maskelidir ve gerçek IP bilgisi gösterilmez.*
+
 ```mermaid
 flowchart TD
     Question[Ziyaretçinin sorusu] --> Assistant[Müşteri asistanı]

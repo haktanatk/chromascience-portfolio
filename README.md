@@ -6,7 +6,7 @@ Laboratuvar cihazları ve kromatografi ürünleri için geliştirilen ChromaScie
 
 **Python · Flask · MySQL · SQLAlchemy · JavaScript · OpenAI**
 
-[Canlı siteyi incele](https://www.chromascience.com/) · [Proje mimarisi](docs/ARCHITECTURE.md) · [Müşteri ve ekip akışları](docs/WORKFLOWS.md)
+[Canlı siteyi incele](https://www.chromascience.com/) · [Proje mimarisi](docs/ARCHITECTURE.md) · [Müşteri ve ekip akışları](docs/WORKFLOWS.md) · [Analiz ve karar desteği](docs/ANALYTICS.md)
 
 Bu depo projenin arayüzünü, mimarisini ve işlevlerini sunan bir portföy çalışmasıdır. Üretim kaynak kodu ve işletim ayrıntıları özel depoda tutulur.
 
@@ -37,6 +37,10 @@ Senaryo akışları ile yapay zeka desteği birlikte kullanılır. Fiyat, stok v
 
 ## Ekip için canlı destek çalışma alanı
 
+![Temsili müşteri bilgileriyle canlı destek çalışma alanı](docs/screenshots/live-support-demo.png)
+
+*Portföy gösterimi için düzenlenmiş ekran: kişi adları ve e-posta adresleri kurgusaldır; telefonlar maskelenmiş, IP bilgisi kaldırılmıştır. Mesaj içindeki kişisel bilgiler de değiştirilmiştir.*
+
 Canlı destek alanı, ziyaretçi sohbetlerini tek bir çalışma ekranında toplar. Ekip; bekleyen görüşmeleri, devam eden konuşmaları ve tamamlanan görüşmeleri takip edebilir.
 
 | İşlev | Ekibe sağladığı kullanım |
@@ -60,6 +64,28 @@ Canlı temsilci istekleri için e-posta bildirimi de desteklenir. Böylece ekibi
 5. İç notlar ve işlem geçmişi üzerinden süreç izlenir; tamamlanan talepler arşivlenebilir.
 
 Sorumlu ataması yapıldığında ilgili çalışana ayrıca e-posta gönderilmesi desteklenir. Bildirim sonucu kayıtta takip edilir; e-posta gönderiminde sorun olması talebin kaybolmasına neden olmaz.
+
+## Site analizi ve karar desteği
+
+![Ziyaretler, ürün ilgisi ve teklif dönüşümünün izlendiği site analizi ekranı](docs/screenshots/site-analytics.png)
+
+*Seçili bir döneme ait analiz çalışma alanının örnek görünümü.*
+
+Analiz alanı, sitenin yalnızca ziyaret alıp almadığını değil, ziyaretlerin ürün ilgisine ve fiyat talebine nasıl dönüştüğünü takip etmeye yardımcı olur. Ekip; ziyaret, sayfa görüntüleme, ürün görüntüleme, sepete ekleme ve teklif taleplerini aynı ekranda inceleyebilir.
+
+| Gösterge / rapor | Şirkete sağladığı katkı |
+| --- | --- |
+| Ziyaret ve sayfa görüntüleme | Sitenin erişimini ve hangi içeriklerin ilgi gördüğünü izlemek |
+| Ürün görüntüleme | Talep gören ürün ve kategorileri belirleyerek katalog sunumunu önceliklendirmek |
+| Sepete ekleme ve teklif talebi | Ürün inceleme ile fiyat talebi arasındaki ilerlemeyi takip etmek |
+| Ziyaretten teklife dönüşüm | Trafiğin fiyat talebine dönüşme oranını izlemek |
+| Günlük grafik ve dönem seçimi | İlginin zaman içindeki değişimini incelemek |
+| Sonuç vermeyen aramalar | Eksik içerikleri, ürün adlandırmalarını veya aramada bulunamayan ihtiyaçları fark etmek |
+| Kaynak ve cihaz raporları | Yönlendiren siteleri ve mobil/masaüstü kullanımını değerlendirmek |
+
+Örneğin, bir ürün sık inceleniyor ancak teklif sepetine az ekleniyorsa ürün açıklaması, teknik bilgiler ve talep oluşturma adımı gözden geçirilebilir. Sonuç vermeyen aramalar ise katalog içeriğini müşteri beklentilerine göre geliştirmek için somut bir iş listesi sağlar.
+
+Bu göstergeler fiyat ve teklif talebini ölçer; doğrudan gerçekleşmiş satış veya gelir anlamına gelmez. [Analiz alanının ayrıntıları ve kullanım örnekleri](docs/ANALYTICS.md).
 
 ## İçerik ve katalog yönetimi
 
